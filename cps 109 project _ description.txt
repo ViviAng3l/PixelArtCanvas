@@ -1,0 +1,20 @@
+﻿This program allows the user to create their own canvas and make some “pixel” art using the provided, limited colour palette.
+
+
+The user will be asked by the program how large they want their canvas height by width. Therefore, if the user wanted 4 by 6, the input should be “4, 6”.
+
+
+The initial grid should look like this (the numbers won’t be shown with the canvas, just there for reference):
+
+
+    0  1   2  3   4  5
+0 ⬜️⬜️⬜️⬜️⬜️⬜️
+1 ⬜️⬜️⬜️⬜️⬜️⬜️
+2 ⬜️⬜️⬜️⬜️⬜️⬜️
+3 ⬜️⬜️⬜️⬜️⬜️⬜️
+
+
+The user will be prompted to enter what colour they’d like for their pixel to be. The colours available are red, orange, yellow, green, blue, purple, pink, black, grey, white, and brown. Any other input besides those will not affect your canvas. You are able to recolour the same spot however many times you like. If the user did not mean to colour a certain spot just enter ‘erase’ when asked for the colour. 
+
+
+Once the user wants to exit they can enter ‘q’ when asked to enter a coordinate to colour.
